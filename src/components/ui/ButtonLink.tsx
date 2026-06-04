@@ -9,13 +9,14 @@ const variants = {
 
 type ButtonLinkProps = AnchorHTMLAttributes<HTMLAnchorElement> & {
   children: ReactNode;
+  href: string;
   variant?: keyof typeof variants;
 };
 
 export function ButtonLink({ children, className = "", variant = "primary", ...props }: ButtonLinkProps) {
   return (
     <a
-      className={`inline-flex min-h-11 items-center justify-center rounded-2xl px-5 py-3 text-center font-semibold transition duration-200 ease-out motion-reduce:transition-none ${variants[variant]} ${className}`}
+      className={`inline-flex min-h-11 items-center justify-center rounded-2xl px-5 py-3 text-center font-semibold transition duration-200 ease-out focus-visible:outline focus-visible:outline-3 focus-visible:outline-offset-4 focus-visible:outline-ring motion-reduce:transition-none ${variants[variant]} ${className}`}
       {...props}
     >
       {children}
