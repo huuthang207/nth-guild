@@ -1,14 +1,15 @@
 import { Footer } from "@/components/landing/Footer";
 import { Header } from "@/components/landing/Header";
+import { SectionShell } from "@/components/landing/SectionShell";
 
 export default function Home() {
   return (
-    <main id="top" className="min-h-dvh overflow-hidden">
+    <main className="min-h-dvh overflow-hidden">
       <Header />
-      <div className="py-20 text-center text-slate-300">
+      <SectionShell className="py-20 text-center text-slate-300">
         <h1 className="font-heading text-4xl text-white">NTH Guild</h1>
         <p className="mt-4 text-lg">Landing page shell is ready.</p>
-      </div>
+      </SectionShell>
       <Footer />
     </main>
   );

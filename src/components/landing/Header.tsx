@@ -5,12 +5,12 @@ import { SectionShell } from "./SectionShell";
 export function Header() {
   return (
     <header className="sticky top-0 z-20 border-b border-white/10 bg-background/80 backdrop-blur-xl">
-      <SectionShell as="div" className="flex min-h-16 items-center justify-between gap-4 py-3">
-        <a href="#top" className="font-heading text-xl tracking-wide text-white">
+      <SectionShell as="div" className="flex min-h-16 flex-wrap items-center justify-between gap-3 py-3">
+        <a href="/" className="font-heading text-xl tracking-wide text-white">
           NTH <span className="text-secondary">Guild</span>
         </a>
 
-        <nav aria-label="Điều hướng chính" className="hidden items-center gap-6 text-sm font-semibold text-slate-300 sm:flex">
+        <nav aria-label="Điều hướng chính" className="order-3 flex w-full items-center gap-4 text-sm font-semibold text-slate-300 sm:order-none sm:w-auto sm:gap-6">
           {navItems.map((item) => (
             <a key={item.href} href={item.href} className="transition hover:text-white">
               {item.label}
