@@ -20,6 +20,9 @@ export const metadata: Metadata = {
   title: "NTH Guild | Discord bot quản lý bang hội",
   description:
     "Landing page giới thiệu NTH Guild, bot Discord giúp Bang Chủ Nghịch Thủy Hàn quản lý thành viên bang hội gọn hơn.",
+  icons: {
+    icon: "/favicon.svg",
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
