@@ -17,7 +17,7 @@ export function HeroSection() {
           NTH Guild giúp Bang Chủ Nghịch Thủy Hàn giảm việc thủ công, nắm tình hình thành viên nhanh hơn và giữ server Discord gọn gàng hơn.
         </p>
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-          <ButtonLink href={ctaLinks.addBot}>Thêm Bot</ButtonLink>
+          <ButtonLink href={ctaLinks.addBot}>Thêm Bot Vào Server</ButtonLink>
           <ButtonLink href={ctaLinks.login} variant="secondary">
             Đăng Nhập
           </ButtonLink>

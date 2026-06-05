@@ -14,7 +14,7 @@ export function CTASection() {
             Bắt đầu với landing page MVP hôm nay, và thay link Discord thật khi bot sẵn sàng hoạt động.
           </p>
           <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-            <ButtonLink href={ctaLinks.addBot}>Thêm Bot</ButtonLink>
+            <ButtonLink href={ctaLinks.addBot}>Thêm Bot Vào Server</ButtonLink>
             <ButtonLink href={ctaLinks.login} variant="secondary">
               Đăng Nhập
             </ButtonLink>
