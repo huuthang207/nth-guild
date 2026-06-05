@@ -1,0 +1,7 @@
+Hãy giúp tôi xây dựng một landing page cung cấp dịch vụ quản lý thành viên trong discord.
+- Mục đích của trang web: Cung cấp dịch vụ quản lý thành viên cho Bang Chủ trong game Nghịch Thủy Hàn để quản lý thành viên trong Bang Hội.
+- Sử dụng Bot discord để đơn giản hóa quá trình quản lý.
+- Trang web có style: Vibrant & Block-based, Minimal & Direct.
+- Màu sắc hài hòa tươi sáng, dễ nhìn.
+- Giao diện đơn giản, dễ dùng.
+- Có CTA: Thêm Bot vào server và Đăng Nhập.

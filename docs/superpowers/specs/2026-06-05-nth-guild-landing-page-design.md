@@ -6,7 +6,7 @@ Date: 2026-06-05
 
 Build a static landing page for **NTH Guild**, a Discord bot service that helps Bang Chủ in Nghịch Thủy Hàn manage guild members directly inside Discord.
 
-The first version is a visual and content MVP. It does not implement Discord OAuth, a real bot invite flow, backend logic, forms, pricing, or dashboard functionality. The two required calls to action, **“Thêm Bot vào server”** and **“Đăng Nhập”**, use placeholder `#` links until real Discord URLs are available.
+The first version is a visual and content MVP. It does not implement Discord OAuth, a real bot invite flow, backend logic, forms, pricing, or dashboard functionality. The two required calls to action, **“Thêm Bot”** and **“Đăng Nhập”**, use placeholder `#` links until real Discord URLs are available.
 
 ## Goals
 
@@ -65,7 +65,7 @@ Content direction:
 - Headline: communicate Discord-based guild member management for Bang Chủ.
 - Supporting copy: explain that the bot reduces manual work and helps track member status faster.
 - CTA group:
-  - Primary: `Thêm Bot vào server`
+  - Primary: `Thêm Bot`
   - Secondary: `Đăng Nhập`
 - Product-style mockup block showing a simplified member management snapshot.
 
@@ -103,7 +103,7 @@ Purpose: close with one clear action path.
 Content:
 
 - Short reminder of the value: manage guild members faster and with less manual work.
-- Primary CTA: `Thêm Bot vào server`
+- Primary CTA: `Thêm Bot`
 - Secondary CTA: `Đăng Nhập`
 - Footer text: simple brand/copyright-style line.
 
@@ -121,18 +121,18 @@ Use UI UX PROMAX guidance for a gaming/social landing page.
 
 Use semantic tokens rather than raw colors scattered across components.
 
-| Role | Value |
-| --- | --- |
-| Background | `#0F0F23` |
-| Foreground | `#E2E8F0` |
-| Primary | `#7C3AED` |
-| On Primary | `#FFFFFF` |
-| Secondary | `#A78BFA` |
-| Accent / CTA | `#F43F5E` |
+| Role          | Value     |
+| ------------- | --------- |
+| Background    | `#0F0F23` |
+| Foreground    | `#E2E8F0` |
+| Primary       | `#7C3AED` |
+| On Primary    | `#FFFFFF` |
+| Secondary     | `#A78BFA` |
+| Accent / CTA  | `#F43F5E` |
 | Muted Surface | `#27273B` |
-| Border | `#4C1D95` |
-| Destructive | `#EF4444` |
-| Ring / Focus | `#7C3AED` |
+| Border        | `#4C1D95` |
+| Destructive   | `#EF4444` |
+| Ring / Focus  | `#7C3AED` |
 
 Design notes:
 
@@ -151,7 +151,7 @@ Use the UI UX PROMAX recommended gaming font pairing:
 Implementation note:
 
 ```css
-@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&family=Russo+One&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@300;400;500;600;700&family=Russo+One&display=swap");
 ```
 
 Typography rules:
@@ -242,7 +242,7 @@ After implementation, verify:
 3. No obvious console errors.
 4. Page is responsive at 375px, 768px, 1024px, and 1440px widths.
 5. Required CTA text appears:
-   - `Thêm Bot vào server`
+   - `Thêm Bot`
    - `Đăng Nhập`
 6. Keyboard navigation reaches header links and CTA links.
 7. Focus rings are visible.
