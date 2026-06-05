@@ -7,13 +7,15 @@ import { WorkflowSection } from "@/components/landing/WorkflowSection";
 
 export default function Home() {
   return (
-    <main className="min-h-dvh overflow-hidden">
+    <>
       <Header />
-      <HeroSection />
-      <FeaturesSection />
-      <WorkflowSection />
-      <CTASection />
+      <main className="overflow-hidden">
+        <HeroSection />
+        <FeaturesSection />
+        <WorkflowSection />
+        <CTASection />
+      </main>
       <Footer />
-    </main>
+    </>
   );
 }

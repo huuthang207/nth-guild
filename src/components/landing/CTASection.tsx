@@ -4,7 +4,7 @@ import { SectionShell } from "./SectionShell";
 
 export function CTASection() {
   return (
-    <SectionShell className="py-16 lg:py-24">
+    <SectionShell as="div" className="py-16 lg:py-24">
       <section className="relative overflow-hidden rounded-[2rem] border border-accent/30 bg-gradient-to-br from-primary/60 via-muted to-accent/30 p-8 text-center shadow-rose sm:p-12">
         <div className="absolute inset-x-10 top-0 h-px bg-gradient-to-r from-transparent via-white/60 to-transparent" aria-hidden="true" />
         <div className="relative mx-auto max-w-3xl">
