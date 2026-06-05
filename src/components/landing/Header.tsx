@@ -12,7 +12,7 @@ export function Header() {
 
         <nav aria-label="Điều hướng chính" className="order-3 flex w-full items-center gap-4 text-sm font-semibold text-slate-300 sm:order-none sm:w-auto sm:gap-6">
           {navItems.map((item) => (
-            <a key={item.href} href={item.href} className="transition hover:text-white">
+            <a key={item.href} href={item.href} className="inline-flex min-h-11 items-center transition hover:text-white">
               {item.label}
             </a>
           ))}
