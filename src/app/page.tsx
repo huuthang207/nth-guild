@@ -1,3 +1,4 @@
+import { CTASection } from "@/components/landing/CTASection";
 import { FeaturesSection } from "@/components/landing/FeaturesSection";
 import { Footer } from "@/components/landing/Footer";
 import { Header } from "@/components/landing/Header";
@@ -11,6 +12,7 @@ export default function Home() {
       <HeroSection />
       <FeaturesSection />
       <WorkflowSection />
+      <CTASection />
       <Footer />
     </main>
   );
